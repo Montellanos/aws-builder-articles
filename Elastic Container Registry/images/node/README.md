@@ -17,11 +17,11 @@ Node.js no se modifica: es el mismo de la imagen oficial.
 
 ## Cómo usarla
 
-Consulta la [guía de uso](https://github.com/Montellanos/aws-builder-articles/blob/main/Elastic%20Container%20Service/images/node/USAGE.md), con el comando de descarga y un Dockerfile de ejemplo.
+Consulta la [guía de uso](https://github.com/Montellanos/aws-builder-articles/blob/main/Elastic%20Container%20Registry/images/node/USAGE.md), con el comando de descarga y un Dockerfile de ejemplo.
 
 ## Código fuente
 
-El Dockerfile de cada versión está en [GitHub](https://github.com/Montellanos/aws-builder-articles/tree/main/Elastic%20Container%20Service/images/node).
+El Dockerfile de cada versión está en [GitHub](https://github.com/Montellanos/aws-builder-articles/tree/main/Elastic%20Container%20Registry/images/node).
 
 ## Licencia
 

@@ -1,6 +1,6 @@
-# Elastic Container Service
+# Elastic Container Registry
 
-Artículos, demos y recursos sobre contenedores en AWS con Amazon Elastic Container Service (ECS). En español y para la comunidad.
+Artículos, demos y recursos sobre imágenes de contenedor en AWS con Amazon Elastic Container Registry (ECR). En español y para la comunidad.
 
 ## Contenido
 
