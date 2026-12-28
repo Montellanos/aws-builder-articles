@@ -26,3 +26,5 @@ RUN apk update && apk add --no-cache \
   zlib=1.4-r0 \
   p11-kit=0.26.2-r1 \
   p11-kit-trust=0.26.2-r1
+
+EXPOSE 8080

@@ -12,3 +12,5 @@ RUN apk update && apk add --no-cache \
   busybox-binsh=1.38.0-r13 \
   ssl_client=1.38.0-r13 \
   zlib=1.4-r0
+
+EXPOSE 8080

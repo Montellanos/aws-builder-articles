@@ -9,6 +9,7 @@ Primera versión, basada en la imagen oficial `alpine:3.25.1`.
 ### Agregado
 
 - Imagen mínima para ejecutar binarios estáticos de Go.
+- Puerto `8080` declarado con `EXPOSE`.
 
 ### Seguridad
 
@@ -21,5 +22,6 @@ No hay vulnerabilidades conocidas pendientes en esta versión.
 ### Ten en cuenta
 
 - Se ejecutó un servidor HTTP mínimo compilado con `go-builder`.
+- `EXPOSE 8080` solo documenta el puerto; la aplicación debe configurarse para escuchar en él.
 
 Los resultados corresponden al análisis con Trivy del 2026-12-27; pueden aparecer vulnerabilidades nuevas después de esa fecha.

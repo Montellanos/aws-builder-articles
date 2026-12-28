@@ -11,6 +11,7 @@ Primera versión, basada en la imagen oficial `node:26.15.1-alpine3.25`.
 - `git`, para descargar código desde repositorios.
 - `jq`, para leer y transformar JSON.
 - El comando `openssl`.
+- Puerto `3000` declarado con `EXPOSE`.
 
 ### Seguridad
 
@@ -34,5 +35,6 @@ También se instalan `path-scurry` 3.0.3, `brace-expansion` 5.1.6 y `@isaacs/non
 
 - `glob` y `minimatch` suben de versión mayor respecto a la que npm declara. Se probaron los comandos `install`, `ci`, `update`, `init`, `pack`, `query`, `diff`, `audit` y `npx`, pero npm no soporta oficialmente esta combinación.
 - npm 12 bloquea por defecto las dependencias que se instalan desde git. Si tu proyecto las usa, agrega `--allow-git=all` a `npm install`.
+- `EXPOSE 3000` solo documenta el puerto; la aplicación debe configurarse para escuchar en él.
 
 Los resultados corresponden al análisis con Trivy del 2026-12-27; pueden aparecer vulnerabilidades nuevas después de esa fecha.

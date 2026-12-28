@@ -33,3 +33,5 @@ ENV PATH="$VIRTUAL_ENV/bin:$PATH"
 
 RUN echo "import os, site; site.addsitedir(os.path.join(os.getcwd(), 'site-packages'))" \
     > "$(python -c 'import sysconfig; print(sysconfig.get_path("purelib"))')/local-site-packages.pth"
+
+EXPOSE 8080

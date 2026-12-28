@@ -53,3 +53,5 @@ RUN npm install -g npm@12.2.3 && \
     rm -rf package && \
     rm -rf /tmp/* && \
     npm cache clean --force
+
+EXPOSE 3000
