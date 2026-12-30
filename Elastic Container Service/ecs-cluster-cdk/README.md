@@ -54,7 +54,10 @@ cdk deploy
 
 ## Cómo probar el contenedor
 
-Como este demo no utiliza Load Balancer, entra en la consola de **Amazon ECS → Clusters → `demo-fargate-cluster` → Tasks**, abre la tarea en ejecución y copia su **Public IP**. Luego abre `http://<IP-PUBLICA>` en tu navegador para ver Nginx funcionando.
+Como este demo no utiliza Load Balancer, entra en la consola de **Amazon ECS → Clusters → `demo-fargate-cluster` → Tasks**, abre la tarea en ejecución, verifica que su estado sea `HEALTHY` y copia su **Public IP**. Luego abre en tu navegador:
+
+- `http://<IP-PUBLICA>` → Página de bienvenida de Nginx.
+- `http://<IP-PUBLICA>/api/health` → Respuesta JSON `{"status": "UP"}`.
 
 ## Limpieza
 
