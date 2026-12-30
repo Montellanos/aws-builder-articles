@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecs-cluster-cdk"
+version = "0.1.0"
+description = "Demo mínimo de clúster ECS Fargate con ALB y Security Groups en AWS CDK (Python)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aws-cdk-lib>=2.150.0,<3.0.0",
+    "constructs>=10.0.0,<11.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["infrastructure*"]
